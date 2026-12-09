@@ -18,7 +18,7 @@ PatentLSBench evaluates large language models and AI agents on life-science task
 | --- | --- | --- | --- |
 | [Chemical NER](chemical-ner/README.md) | Patent claims or description text | Chemical entities and associated molecular structures | Released · [Test data](chemical-ner/data/test.jsonl) |
 | [Chemical OCSR](chemical-ocsr/README.md) | Chemical structure image or single-page PDF | Molecular structures; PDF mode also includes chemical-region boxes | Released · [Test data](chemical-ocsr/data/test.jsonl) |
-| [LCA](lca/) | One complete composition-of-matter patent PDF | Ranked candidate molecules with patent identifiers and corresponding structures or sequences | Released · [Test data](lca/data/test.jsonl) · [Scoring](lca/evaluation/README.md) |
+| [LCA](lca/) | One complete composition-of-matter patent PDF | Ranked candidate molecules with patent identifiers and corresponding structures or sequences | Released · [Test data](lca/data/test.jsonl) |
 | [SAR](sar/README.md) | Single complete patent PDF | Activity measurements linked to representative complete small-molecule structures and separate evidence locations | Released · [Test data](sar/data/test.jsonl) |
 | [LS Research](ls-research/) | Research question | Answer or report with source citations | Planned: end of December 2026 |
 
