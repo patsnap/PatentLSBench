@@ -10,7 +10,7 @@
 
 PatentLSBench 以专利证据为基础，评测大语言模型与 AI Agent 的生命科学专业任务能力。
 
-[GitHub](https://github.com/patsnap/PatentLSBench/blob/main/README.zh.md) | [🤗 Chemical NER](https://huggingface.co/datasets/PatSnap/chemical-ner-bench/blob/main/README.zh.md) | [🤗 Chemical OCSR](https://huggingface.co/datasets/PatSnap/chemical-ocsr-bench/blob/main/README.zh.md) | [🤗 SAR](https://huggingface.co/datasets/PatSnap/sar-bench/blob/main/README.zh.md)
+[GitHub](https://github.com/patsnap/PatentLSBench/blob/main/README.zh.md) | [🤗 Chemical NER](https://huggingface.co/datasets/PatSnap/chemical-ner-bench/blob/main/README.zh.md) | [🤗 Chemical OCSR](https://huggingface.co/datasets/PatSnap/chemical-ocsr-bench/blob/main/README.zh.md) | [🤗 SAR](https://huggingface.co/datasets/PatSnap/sar-bench/blob/main/README.zh.md) | [🤗 LCA](https://huggingface.co/datasets/PatSnap/lca-bench/blob/main/README.zh.md)
 
 ## 评测任务
 
@@ -18,7 +18,7 @@ PatentLSBench 以专利证据为基础，评测大语言模型与 AI Agent 的�
 | --- | --- | --- | --- |
 | [Chemical NER](chemical-ner/README.zh.md) | 专利权利要求或说明书文本 | 化学实体及关联分子结构 | 已发布 · [测试数据](chemical-ner/data/test.jsonl) |
 | [Chemical OCSR](chemical-ocsr/README.zh.md) | 化学结构图像或单页 PDF | 分子结构；PDF 模式另含化学结构区域框 | 已发布 · [测试数据](chemical-ocsr/data/test.jsonl) |
-| [LCA](lca/README.zh.md) | 一篇完整的核心物质专利 PDF | 按优先级排列的候选分子、专利内标识及对应结构或序列 | 已发布 · [测试数据](lca/data/test.jsonl) · [评分说明](lca/evaluation/README.zh.md) · [🤗 Hugging Face](https://huggingface.co/datasets/PatSnap/lca-bench/blob/main/README.zh.md) |
+| [LCA](lca/README.zh.md) | 一篇完整的核心物质专利 PDF | 按优先级排列的候选分子、专利内标识及对应结构或序列 | 已发布 · [测试数据](lca/data/test.jsonl) · [评分说明](lca/evaluation/README.zh.md) |
 | [SAR](sar/README.zh.md) | 单篇完整专利 PDF | 关联代表性完整小分子结构及独立证据位置的活性测量 | 已发布 · [测试数据](sar/data/test.jsonl) |
 | [LS Research](ls-research/) | 研究问题 | 完整回答或报告及来源引用 | 计划于 2026 年 12 月底开源 |
 
